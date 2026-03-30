@@ -1,0 +1,181 @@
+{
+    "irfana": [
+        {
+            "file": "WhatsApp Image 2026-03-17 at 11.44.46 PM.jpeg",
+            "result": "NO FACE",
+            "reason": "No face detected in the selected image.",
+            "date": "2026-03-30",
+            "time": "10:48:49"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Natural texture and stable contrast were detected.",
+            "date": "2026-03-30",
+            "time": "11:20:53"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:32:06"
+        },
+        {
+            "file": "webcam_session",
+            "result": "FAKE FACE",
+            "reason": "At least one detected face showed blur or uneven contrast.",
+            "date": "2026-03-30",
+            "time": "11:33:23"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:39:08"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:39:19"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:40:02"
+        },
+        {
+            "file": "webcam_session",
+            "result": "FAKE FACE",
+            "reason": "At least one detected face showed blur or uneven contrast.",
+            "date": "2026-03-30",
+            "time": "11:41:04"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:41:33"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:41:48"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:49:25"
+        },
+        {
+            "file": "Screenshot 2026-03-11 090119.png",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "11:50:05"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:22:12"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:24:54"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:31:42"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 10.54.20 AM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:43:16"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 11.06.56 AM.jpeg",
+            "result": "FAKE FACE",
+            "reason": "At least one detected face showed blur or uneven contrast.",
+            "date": "2026-03-30",
+            "time": "12:43:34"
+        },
+        {
+            "file": "WhatsApp Image 2026-03-30 at 12.44.25 PM.jpeg",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:44:55"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:47:34"
+        }
+    ],
+    "Fathimathu Lubaina": [
+        {
+            "file": "WhatsApp Image 2026-03-30 at 11.06.56 AM.jpeg",
+            "result": "FAKE FACE",
+            "reason": "Blur and uneven contrast suggest possible manipulation.",
+            "date": "2026-03-30",
+            "time": "11:08:19"
+        },
+        {
+            "file": "webcam_session",
+            "result": "FAKE FACE",
+            "reason": "At least one detected face showed blur or uneven contrast.",
+            "date": "2026-03-30",
+            "time": "12:36:24"
+        },
+        {
+            "file": "webcam_session",
+            "result": "FAKE FACE",
+            "reason": "At least one detected face showed blur or uneven contrast.",
+            "date": "2026-03-30",
+            "time": "12:37:13"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:37:27"
+        },
+        {
+            "file": "webcam_session",
+            "result": "REAL FACE",
+            "reason": "Detected face regions showed stable texture and contrast.",
+            "date": "2026-03-30",
+            "time": "12:38:45"
+        },
+        {
+            "file": "webcam_session",
+            "result": "FAKE FACE",
+            "reason": "At least one detected face showed blur or uneven contrast.",
+            "date": "2026-03-30",
+            "time": "12:39:48"
+        }
+    ]
+}
